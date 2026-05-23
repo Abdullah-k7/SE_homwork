@@ -1,0 +1,8 @@
+C:\Users\allai\OneDrive\سطح المكتب\SE2\MvcTodoApp\MvcTodoApp\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\allai\OneDrive\سطح المكتب\SE2\MvcTodoApp\MvcTodoApp\obj\Debug\net8.0\MvcTodoApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\allai\OneDrive\سطح المكتب\SE2\MvcTodoApp\MvcTodoApp\obj\Debug\net8.0\MvcTodoApp.AssemblyInfoInputs.cache
+C:\Users\allai\OneDrive\سطح المكتب\SE2\MvcTodoApp\MvcTodoApp\obj\Debug\net8.0\MvcTodoApp.AssemblyInfo.cs
+C:\Users\allai\OneDrive\سطح المكتب\SE2\MvcTodoApp\MvcTodoApp\obj\Debug\net8.0\MvcTodoApp.csproj.CoreCompileInputs.cache
+C:\Users\allai\OneDrive\سطح المكتب\SE2\MvcTodoApp\MvcTodoApp\obj\Debug\net8.0\MvcTodoApp.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\allai\OneDrive\سطح المكتب\SE2\MvcTodoApp\MvcTodoApp\obj\Debug\net8.0\MvcTodoApp.RazorAssemblyInfo.cache
+C:\Users\allai\OneDrive\سطح المكتب\SE2\MvcTodoApp\MvcTodoApp\obj\Debug\net8.0\MvcTodoApp.RazorAssemblyInfo.cs
